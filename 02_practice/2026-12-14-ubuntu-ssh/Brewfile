@@ -1,0 +1,30 @@
+# Ubuntu Desktop Brewfile
+# Install with: brew bundle --file=/path/to/Brewfile
+# These formulae provide Linux bottles and replace the command-line Homebrew packages.
+
+brew "inetutils" # TELNET and GNU networking tools; Homebrew's telnet formula is macOS-only
+brew "mise" # Polyglot runtime manager
+brew "tcl-tk" # Tool Command Language and Tk
+brew "mariadb" # Drop-in replacement for MySQL
+brew "httpd" # Apache HTTP server (Homebrew formula name)
+brew "php" # General-purpose scripting language
+brew "ansible" # Deployment and configuration automation
+brew "rust-analyzer" # Rust language server
+brew "rustup" # Rust toolchain installer
+brew "tree"
+brew "fish"
+brew "htop"
+brew "nginx"
+brew "nmap"
+brew "texlive" # Full TeX Live distribution
+brew "smartmontools" # Disk health tools (smartctl)
+brew "rclone" # Google Drive and other cloud storage via CLI
+brew "podman" # Rootless containers as an OrbStack alternative
+
+# Ubuntu desktop apps installed by bootstrap.sh with Snap or APT:
+#   code, drawio, android-studio, ghostty, wireshark, virt-manager
+#
+# macOS-only apps have no direct Linux client: Google Drive (use web/rclone),
+# iTerm2 (use the desktop terminal), HackGen font (install its Linux font files),
+# Teams and Notion (use their web apps), DriveDX (use smartctl), Stats
+# (GNOME System Monitor), UTM (use virt-manager/QEMU), and OrbStack (use Podman).
