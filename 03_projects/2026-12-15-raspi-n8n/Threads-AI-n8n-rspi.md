@@ -121,6 +121,17 @@ sg docker -c "docker compose up -d"
  ✔ Container n8n                    Started 25.7s
 ```
 
+n8nにログインした
+ダッシュボードが現れた
+
+一通りのGmailアカウント作成とfacabookアカウント作成、instaglam,threadsアカウント作成までした
+アカウントの公開設定と、各種名前の仮登録(test)をした。
+
+geministudioAPIの取得
+18歳未満は不可ということでローカルLLMも考えたが厳しいので諦めた
+
+# 2027/09/13になったら再び開始する
+
 ---
 
 ## 4. Next Actions（TODO更新）
