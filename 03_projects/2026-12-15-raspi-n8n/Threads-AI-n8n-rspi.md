@@ -130,7 +130,20 @@ n8nにログインした
 geministudioAPIの取得
 18歳未満は不可ということでローカルLLMも考えたが厳しいので諦めた
 
+Dockerを止めたコマンド
+cd ~/Threads-AI/n8n
+docker compose stop
+
+
 # 2027/09/13になったら再び開始する
+
+n8n Docker起動コマンド
+
+# そのまま再開する場合
+cd ~/Threads-AI/n8n && docker compose start
+
+# 最新版のn8nにアップデートして再開する場合
+cd ~/Threads-AI/n8n && docker compose pull && docker compose up -d
 
 ---
 
