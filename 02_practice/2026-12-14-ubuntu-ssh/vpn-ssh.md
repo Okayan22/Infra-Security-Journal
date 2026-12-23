@@ -20,6 +20,8 @@ sudo systemctl enable --now ssh
 ### Brewfileとbootstrap.shでアプリケーションを管理する
 自分のmacのデータをベースにAIによってUbuntu用に書き直したものを使用した。※同ディレクトリ内に置いてある。
 
+#### よく調べたらUbuntuではaptが管理してくれているためこのようなファイルは作らなくても良いことがわかった。
+
 
 ### tailscareの導入
 
@@ -82,4 +84,4 @@ sudo tailscale up
 - Ubuntu標準の GNOME Remote Desktop だと、二重ログインがが出たり出なかったリト不安定だったのと、繋がっても真っ暗な画面のままであった。
 - 標準機能をオフにして **`xrdp`** を導入し、本体側はログアウト運用にすることで解決したい。
 
-2026-12-15-ubuntu-VNC-setupに続く...
+2026-12-15-ubuntu-vnc-setupに続く...
